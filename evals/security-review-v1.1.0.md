@@ -1,5 +1,7 @@
 # v1.1.0 Security Review
 
+> Historical snapshot: this report describes v1.1.0 and predates the current release. It is published as dated evaluation evidence, not as a current security guarantee; run `npm run check` for current validation.
+
 Snapshot: 2026-08-01 on Windows 11 with Node.js 24.18.0, npm 11.16.0, Python 3.12.10, and GitHub CLI 2.96.0. This is a repository-grounded maintainer review, not a third-party audit or a guarantee of semantic correctness.
 
 ## Executive Summary

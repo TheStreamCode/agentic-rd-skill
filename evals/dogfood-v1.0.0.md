@@ -1,5 +1,7 @@
 # v1.0.0 End-to-End Dogfood
 
+> Historical snapshot: this report describes v1.0.0 and predates the current release. It is published as dated evaluation evidence, not as current package metrics; run `npm run benchmark` for current measurements.
+
 Snapshot: 2026-07-31 on Windows 11, Node.js 24, GitHub CLI 2.96.0. This is a maintainer-orchestrated evaluation of the published v1.0.0 workflow on its own repository. It is not a blinded comparison or independent user study.
 
 ## Scope
