@@ -1,5 +1,7 @@
 # Utility And UX Review
 
+> Historical snapshot: this report predates the current release. It is published as dated evaluation evidence, not as current package metrics; run `npm run benchmark` for current measurements.
+
 Historical snapshot: 2026-07-18, v1 working tree on Windows 11. Values below are retained as dated evidence and are not current package metrics. See [`dogfood-v1.0.0.md`](dogfood-v1.0.0.md) and run `npm run benchmark` for current evidence. This is a structured maintainer evaluation, not an independent user study, and it does not establish model-quality, token-cost, or business-outcome improvements.
 
 ## Evaluation Method

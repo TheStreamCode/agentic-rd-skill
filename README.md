@@ -176,6 +176,10 @@ Release preparation also uses the hash-pinned Agent Skills reference validator a
 
 The repository contains the installable package under [`skills/agentic-rd-skill`](skills/agentic-rd-skill), repository validators and benchmarks under `scripts/`, deterministic tests under `tests/`, and dated evidence under `evals/`. Point-in-time measurements belong in dated evaluation files; `npm run benchmark` is the current source.
 
+### Evaluation evidence
+
+The `evals/` directory publishes dated maintainer evaluations as historical snapshots: the [v1.0.0 end-to-end dogfood](evals/dogfood-v1.0.0.md), the [v1.1.0 security review](evals/security-review-v1.1.0.md) and the [utility and UX review](evals/usability-review.md). They predate version 1.2.0, describe the version and date stated in each file, and are superseded for current measurements by `npm run benchmark` and the automated tests. They are self-issued maintainer reports, not independent audits or user studies.
+
 ## Support
 
 Ask usage questions in [GitHub Discussions](https://github.com/TheStreamCode/agentic-rd-skill/discussions) and report reproducible defects in [GitHub Issues](https://github.com/TheStreamCode/agentic-rd-skill/issues). See [`SUPPORT.md`](SUPPORT.md) and [`SECURITY.md`](SECURITY.md) for the support and reporting policies.
